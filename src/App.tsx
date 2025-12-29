@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect } from "react";
 import { connectToDeepgram } from "./services/deepgram";
 import {
   startStreaming,
@@ -17,7 +17,7 @@ function App() {
 
   // 🔥 Waveform volume
   const [volume, setVolume] = useState(0);
-  const rafRef = useRef<number | null>(null);
+ 
 
   async function start() {
     if (recording) return;
